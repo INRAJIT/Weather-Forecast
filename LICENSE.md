@@ -1,21 +1,30 @@
-# Project Showcase License
+BSD 3-Clause License
 
-This project is a showcase of my abilities in Android development. All code within this project is self-constructed and intended solely for demonstration purposes. By accessing or using this project, you agree to the following terms:
+Copyright (c) 2025, Rajit Raha
+All rights reserved.
 
-1. **No Use or Reuse**: You may not use, download, or copy any part of this code for any purpose other than viewing it as a demonstration of my skills.
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
 
-2. **No Redistribution**: You may not distribute this code to others or make it publicly available.
+1. Redistributions of source code must retain the above copyright notice,
+   this list of conditions and the following disclaimer.
 
-3. **No Modification**: You may not modify or adapt this code for any purpose.
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
 
-4. **No Commercial Use**: This code may not be used for commercial purposes.
+3. Neither the name of the copyright holder nor the names of its contributors
+   may be used to endorse or promote products derived from this software
+   without specific prior written permission.
 
-5. **Attribution**: If you reference or showcase this project, please provide appropriate attribution to the original author (Me:Vedant.R.J.Chourey).
-
-## Disclaimer
-
-This project is not intended for production use, and the author assumes no liability for any consequences resulting from its use.
-
----
-
-**Note**: All Rights for this ***Project*** are 'Reserved' to the owner of this ***Repository***
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF
+THE POSSIBILITY OF SUCH DAMAGE.
